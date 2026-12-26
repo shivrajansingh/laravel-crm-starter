@@ -1,0 +1,9 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Forward every request into the public/ directory so the application can be
+    # served from the project root on shared hosting. On VPS/cloud hosting set
+    # the web server document root to public/ directly instead.
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

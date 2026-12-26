@@ -1,0 +1,5 @@
+@include('template.adminbite.header')
+@include('template.adminbite.sidebar')
+@include('template.adminbite.breadcrumb')
+@yield('content')
+@include('template.adminbite.footer')

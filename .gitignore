@@ -1,0 +1,55 @@
+### OS / editor files ###
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+.phpintel/
+
+### Environment & secrets ###
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+### Dependencies & build output ###
+/vendor
+/node_modules
+npm-debug.log
+yarn-error.log
+/public/hot
+/public/storage
+
+### Laravel runtime data ###
+/storage/logs/*
+!/storage/logs/.gitignore
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/storage/app/*
+!/storage/app/.gitignore
+/storage/debugbar
+/storage/users
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+### User uploads and imported files ###
+/public/uploads
+/public/csv
+/public/database
+
+### Local databases & test artifacts ###
+/database/*.sqlite
+/database/*.sqlite-journal
+/database/dumps
+.phpunit.result.cache
+coverage/
+
+### Legacy / junk ###
+*.log
+*.zip
+*.phar
